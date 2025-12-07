@@ -1,0 +1,99 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 600px;
+}
+
+/* Desktop layout */
+@media (min-width: 600px) {
+  .card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/* Content styling */
+.content {
+  padding: 25px;
+}
+
+.category {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: hsl(228, 12%, 48%);
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: hsl(228, 12%, 48%);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.current {
+  font-size: 30px;
+  font-family: 'Fraunces', serif;
+  color: hsl(158, 36%, 37%);
+}
+
+.old {
+  font-size: 14px;
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+/* Button */
+.add-to-cart {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart:hover,
+.add-to-cart:focus {
+  background-color: hsl(158, 36%, 20%);
+}
